@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Hiral Chauhan — Data Analyst & AI Enthusiast</title>
+<meta name="description" content="Portfolio of Hiral Chauhan — Data Analyst, Power BI Developer, and AI & Machine Learning Enthusiast." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- Loading Screen -->
+<div class="loader" id="loader">
+  <div class="loader-ring"></div>
+  <p>Loading Portfolio…</p>
+</div>
+
+<!-- Animated Background -->
+<div class="bg-anim">
+  <div class="grid-overlay"></div>
+  <div class="blur-circle c1"></div>
+  <div class="blur-circle c2"></div>
+  <div class="blur-circle c3"></div>
+</div>
+
+<!-- Cursor Glow -->
+<div class="cursor-glow" id="cursorGlow"></div>
+
+<!-- Header -->
+<header class="nav-glass" id="header">
+  <div class="nav-wrap">
+    <a href="#home" class="logo">HC</a>
+    <nav class="nav-links" id="navLinks">
+      <a href="#home" class="active">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#experience">Experience</a>
+      <a href="#education">Education</a>
+      <a href="#certifications">Certifications</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="theme-toggle" id="themeToggle" aria-label="Toggle theme">
+        <svg class="icon-sun" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="5"/><path d="M12 1v2M12 21v2M4.2 4.2l1.4 1.4M18.4 18.4l1.4 1.4M1 12h2M21 12h2M4.2 19.8l1.4-1.4M18.4 5.6l1.4-1.4"/></svg>
+        <svg class="icon-moon" viewBox="0 0 24 24" fill="currentColor"><path d="M21 12.79A9 9 0 1111.21 3 7 7 0 0021 12.79z"/></svg>
+      </button>
+      <button class="hamburger" id="hamburger" aria-label="Menu"><span></span><span></span><span></span></button>
+    </div>
+  </div>
+</header>
+
+<!-- Hero -->
+<section id="home" class="hero">
+  <div class="container hero-grid">
+    <div class="hero-left reveal-left">
+      <p class="greeting">✨ Hi, I'm</p>
+      <h1 class="name">Hiral <span class="grad-text">Chauhan</span></h1>
+      <h2 class="typing"><span id="typed"></span><span class="cursor-bar">|</span></h2>
+      
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary click-sound">View Projects</a>
+        <a href="resume.pdf" download class="btn btn-ghost click-sound">↓ Download Resume</a>
+        <a href="#contact" class="btn btn-ghost click-sound">Contact Me</a>
+        <a href="https://www.linkedin.com/in/hiral-chauhan-6aa51a330?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" class="btn btn-linkedin click-sound">
+          <svg viewBox="0 0 24 24" fill="currentColor" width="18" height="18"><path d="M20.5 3h-17A1.5 1.5 0 002 4.5v15A1.5 1.5 0 003.5 21h17a1.5 1.5 0 001.5-1.5v-15A1.5 1.5 0 0020.5 3zM8 18H5V9h3zM6.5 7.7A1.7 1.7 0 118.2 6a1.7 1.7 0 01-1.7 1.7zM19 18h-3v-4.6c0-1.1-.4-1.9-1.4-1.9a1.5 1.5 0 00-1.4 1 2 2 0 00-.1.7V18h-3V9h3v1.3a3 3 0 012.7-1.5c2 0 3.2 1.3 3.2 3.9z"/></svg>
+          LinkedIn
+        </a>
+      </div>
+    </div>
+    <div class="hero-right reveal-right">
+      <div class="avatar-wrap floating">
+        <div class="avatar-ring"></div>
+        <img src="profile.png" alt="Hiral Chauhan" class="avatar" />
+      </div>
+      <div class="badge-pill">
+        <span class="dot"></span> Available for opportunities
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- About -->
+<section id="about" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">About <span class="grad-text">Me</span></h2>
+    <div class="glass-card about-card reveal">
+      <p>I'm a Bachelor of Computer Science Engineering graduate from Shroff SR Rotary Institute of Chemical Technology with a strong foundation in Data Analytics, Business Intelligence, Artificial Intelligence, and Web Development.</p>
+      <p>My experience includes developing interactive dashboards, performing data validation and quality checks, building machine learning solutions, and creating responsive web applications.</p>
+      <p>I enjoy analyzing complex datasets, identifying trends, and developing innovative solutions that improve business performance and decision-making.</p>
+      <p>I am continuously learning emerging technologies in AI, Machine Learning, Data Science, and Business Intelligence to stay aligned with industry demands.</p>
+    </div>
+    <div class="stats-grid">
+      <div class="stat glass-card reveal"><h3 class="count" data-target="6">0</h3><p>Projects</p></div>
+      <div class="stat glass-card reveal"><h3 class="count" data-target="3">0</h3><p>Internships</p></div>
+      <div class="stat glass-card reveal"><h3 class="count" data-target="6">0</h3><p>Certifications</p></div>
+      <div class="stat glass-card reveal"><h3 class="count" data-target="8.11" data-decimal="true">0</h3><p>CGPA</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- Skills -->
+<section id="skills" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Skills & <span class="grad-text">Expertise</span></h2>
+    <div class="skills-grid">
+      <div class="glass-card skill-cat reveal">
+        <h3>📊 Data Analytics & BI</h3>
+        <div class="soft-tags">
+          <span>Power BI</span><span>DAX</span><span>Advanced Excel</span><span>Power Query</span>
+          <span>Pivot Tables</span><span>Dashboard Development</span><span>Data Visualization</span>
+        </div>
+      </div>
+      <div class="glass-card skill-cat reveal">
+        <h3>🗄️ Database</h3>
+        <div class="soft-tags">
+          <span>SQL Server</span><span>MySQL</span><span>PostgreSQL</span>
+        </div>
+      </div>
+      <div class="glass-card skill-cat reveal">
+        <h3>💻 Programming</h3>
+        <div class="soft-tags">
+          <span>Python</span><span>C++</span><span>Java</span><span>JavaScript</span><span>PHP</span>
+        </div>
+      </div>
+      <div class="glass-card skill-cat reveal">
+        <h3>🤖 AI & ML</h3>
+        <div class="soft-tags">
+          <span>Machine Learning</span><span>Deep Learning</span><span>TensorFlow</span><span>PyTorch</span>
+          <span>Scikit-Learn</span><span>Computer Vision</span><span>NLP</span><span>OpenCV</span><span>LangChain</span>
+        </div>
+      </div>
+      <div class="glass-card skill-cat reveal">
+        <h3>🌐 Web Development</h3>
+        <div class="soft-tags">
+          <span>HTML</span><span>CSS</span><span>Bootstrap</span><span>JavaScript</span><span>PHP</span>
+        </div>
+      </div>
+      <div class="glass-card skill-cat reveal">
+        <h3>🌱 Soft Skills</h3>
+        <div class="soft-tags">
+          <span>Problem Solving</span><span>Analytical Thinking</span><span>Communication</span>
+          <span>Critical Thinking</span><span>Team Collaboration</span><span>Time Management</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Projects -->
+<section id="projects" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Featured <span class="grad-text">Projects</span></h2>
+    <div class="projects-grid">
+      <article class="glass-card project-card tilt reveal">
+        <div class="project-thumb"><img src="img/p-deepfake.png" alt="Deepfake Detection" loading="lazy" width="1200" height="800"></div>
+        <h3>Deepfake Video Detection System</h3>
+        <p>Developed an advanced deepfake face detection system using the Celeb-DF dataset and state-of-the-art deep learning architectures. Implemented MTCNN for face detection and dlib for facial landmark alignment.</p>
+        <div class="badges">
+          <span>Python</span><span>PyTorch</span><span>OpenCV</span><span>EfficientNet</span><span>ConvNeXt</span><span>MTCNN</span><span>Dlib</span>
+        </div>
+        <ul class="achievements">
+          <li>Deepfake detection</li><li>Landmark alignment</li><li>Precision · Recall · F1</li><li>Multimedia Forensics</li>
+        </ul>
+      </article>
+      <article class="glass-card project-card tilt reveal">
+        <div class="project-thumb"><img src="img/p-car.png" alt="Car Sales Dashboard" loading="lazy" width="1200" height="800"></div>
+        <h3>Car Sales Analytics Dashboard</h3>
+        <p>Interactive Excel dashboard delivering deep insights into car sales performance with dynamic reports and KPI tracking.</p>
+        <div class="badges"><span>Advanced Excel</span><span>Pivot</span><span>Macros</span><span>Charts</span></div>
+        <ul class="achievements"><li>Dynamic reports</li><li>Sales KPIs</li><li>Trend Analysis</li><li>Filtering</li></ul>
+      </article>
+      <article class="glass-card project-card tilt reveal">
+        <div class="project-thumb"><img src="img/p-techgear.png" alt="Tech Gear Manufacturing Dashboard" data-images="img/p-techgear.png,img/p-techgear-2.png,img/p-techgear-3.png,img/p-techgear-4.png" loading="lazy" width="1200" height="800"><span class="thumb-count">+3</span></div>
+        <h3>Tech Gear Manufacturing Dashboard</h3>
+        <p>End-to-end Power BI dashboard covering production, inventory, and profitability across the manufacturing lifecycle.</p>
+        <div class="badges"><span>Power BI</span><span>DAX</span><span>SQL</span></div>
+        <ul class="achievements"><li>Production</li><li>Inventory</li><li>Profitability</li><li>KPIs</li></ul>
+      </article>
+      <article class="glass-card project-card tilt reveal">
+        <div class="project-thumb"><img src="img/p-pizza.png" alt="Pizza Sales Dashboard" data-images="img/p-pizza.png,img/p-pizza-2.png" loading="lazy" width="1200" height="800"><span class="thumb-count">+1</span></div>
+        <h3>Pizza Sales Dashboard</h3>
+        <p>Interactive Power BI report analyzing pizza sales trends, best/worst sellers, category performance and daily/monthly order patterns.</p>
+        <div class="badges"><span>Power BI</span><span>DAX</span><span>Data Modeling</span></div>
+        <ul class="achievements"><li>Revenue KPIs</li><li>Category insights</li><li>Trend analysis</li><li>Best sellers</li></ul>
+      </article>
+      <article class="glass-card project-card tilt reveal">
+        <div class="project-thumb"><img src="img/p-zomato.png" alt="Zomato Restaurants Analysis" loading="lazy" width="1200" height="800"></div>
+        <h3>Zomato Restaurants Analysis</h3>
+        <p>Power BI dashboard exploring 9K+ restaurants across countries, cuisines, ratings, votes, online delivery and table booking behaviour.</p>
+        <div class="badges"><span>Power BI</span><span>Power Query</span><span>DAX</span></div>
+        <ul class="achievements"><li>Geo analysis</li><li>Cuisine insights</li><li>Ratings & votes</li><li>Delivery trends</li></ul>
+      </article>
+      <article class="glass-card project-card tilt reveal">
+        <div class="project-thumb"><img src="img/p-blinkit.png" alt="Blinkit Sales Dashboard" loading="lazy" width="1200" height="800"></div>
+        <h3>Blinkit Sales Dashboard</h3>
+        <p>Tableau dashboard for Blinkit covering total sales, item types, outlet size, location and establishment year with dynamic filters.</p>
+        <div class="badges"><span>Tableau</span><span>Data Viz</span><span>Excel</span></div>
+        <ul class="achievements"><li>Sales KPIs</li><li>Outlet analysis</li><li>Item performance</li><li>Interactive filters</li></ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- Experience -->
+<section id="experience" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Experience</h2>
+    <div class="timeline">
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="glass-card">
+          <span class="tl-year">2024</span>
+          <h3>Web Development Intern</h3>
+          <p class="tl-org">NEOTECHSOLUTIONS</p>
+          <ul class="exp-list">
+            <li>Developed responsive web applications using Bootstrap, PHP, JavaScript, and MySQL.</li>
+            <li>Worked on frontend-backend integration.</li>
+            <li>Managed databases and dynamic web functionalities.</li>
+            <li>Collaborated with development teams to deliver user-focused solutions.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="glass-card">
+          <span class="tl-year">2023</span>
+          <h3>Web Development Intern</h3>
+          <p class="tl-org">Cloud Infosoft</p>
+          <ul class="exp-list">
+            <li>Worked on HTML, CSS, and Agile Development methodologies.</li>
+            <li>Participated in website design and implementation tasks.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="tl-item reveal">
+        <div class="tl-dot"></div>
+        <div class="glass-card">
+          <span class="tl-year">2022</span>
+          <h3>Front-End Development Intern</h3>
+          <p class="tl-org">TECHOMAX</p>
+          <ul class="exp-list">
+            <li>Learned web development fundamentals.</li>
+            <li>Implemented responsive webpage layouts.</li>
+            <li>Improved user interface design and website structure.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Certifications -->
+<section id="certifications" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Certifications</h2>
+    <div class="cert-grid">
+      <div class="glass-card cert reveal">✅ Data Analytics — Weltec Institute</div>
+      <div class="glass-card cert reveal">✅ Data Science — Weltec Institute</div>
+      <div class="glass-card cert reveal">✅ Data Analysis — Skillshop (Google Analytics Certification)</div>
+      <div class="glass-card cert reveal">✅ AI Tools — Be10x</div>
+      <div class="glass-card cert reveal">✅ Data Analytics — Oneroadmap, Deloitte, Tvtv (Forage)</div>
+      <div class="glass-card cert reveal">✅ AI and Data Scientist — Oneroadmap</div>
+    </div>
+  </div>
+</section>
+
+<!-- Education -->
+<section id="education" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Education</h2>
+    <div class="glass-card edu-card reveal">
+      <span class="tl-year">2021 – 2025</span>
+      <h3>Bachelor of Computer Science Engineering</h3>
+      <p class="tl-org">Shroff SR Rotary Institute of Chemical Technology</p>
+      <div class="edu-stats">
+        <div><strong>CGPA</strong><span>8.11</span></div>
+        <div><strong>SPI</strong><span>8.79</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Contact -->
+<section id="contact" class="section">
+  <div class="container">
+    <h2 class="section-title reveal">Let's <span class="grad-text">Connect</span></h2>
+    <div class="contact-grid">
+      <a href="mailto:hiralchauhan150203@gmail.com" class="glass-card contact-card reveal click-sound">
+        <div class="c-ico">✉️</div><h3>Email</h3><p>hiralchauhan150203@gmail.com</p>
+      </a>
+      <a href="tel:+919313089962" class="glass-card contact-card reveal click-sound">
+        <div class="c-ico">📞</div><h3>Phone</h3><p>+91 93130 89962</p>
+      </a>
+      <div class="glass-card contact-card reveal">
+        <div class="c-ico">📍</div><h3>Location</h3><p>Gujarat, India</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- Footer -->
+<footer class="footer glass-card">
+  <div class="footer-inner">
+    <div class="social">
+      <a href="https://www.linkedin.com/in/hiral-chauhan-6aa51a330?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener" aria-label="LinkedIn" class="click-sound">
+        <svg viewBox="0 0 24 24" fill="currentColor" width="22" height="22"><path d="M20.5 3h-17A1.5 1.5 0 002 4.5v15A1.5 1.5 0 003.5 21h17a1.5 1.5 0 001.5-1.5v-15A1.5 1.5 0 0020.5 3zM8 18H5V9h3zM6.5 7.7A1.7 1.7 0 118.2 6a1.7 1.7 0 01-1.7 1.7zM19 18h-3v-4.6c0-1.1-.4-1.9-1.4-1.9a1.5 1.5 0 00-1.4 1 2 2 0 00-.1.7V18h-3V9h3v1.3a3 3 0 012.7-1.5c2 0 3.2 1.3 3.2 3.9z"/></svg>
+      </a>
+      <a href="mailto:hiralchauhan150203@gmail.com" aria-label="Email" class="click-sound">✉️</a>
+    </div>
+    <p>Made with 💚 by <strong>Hiral Chauhan</strong> · © <span id="year"></span></p>
+  </div>
+</footer>
+
+<button class="to-top click-sound" id="toTop" aria-label="Back to top">↑</button>
+
+<!-- Lightbox -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-hidden="true">
+  <button class="lb-close" id="lbClose" aria-label="Close">×</button>
+  <button class="lb-nav lb-prev" id="lbPrev" aria-label="Previous">‹</button>
+  <img class="lb-img" id="lbImg" alt="" />
+  <div class="lb-caption" id="lbCaption"></div>
+  <button class="lb-nav lb-next" id="lbNext" aria-label="Next">›</button>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
